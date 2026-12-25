@@ -28,4 +28,4 @@ The rules are checked from top to bottom, and the first match wins.
 
 ## Related
 
-[HomeHalo](https://github.com/akisuda038/HomeHalo) is the hardware version of this idea.
+HomeHalo is the hardware version of this idea. Its code is private.
